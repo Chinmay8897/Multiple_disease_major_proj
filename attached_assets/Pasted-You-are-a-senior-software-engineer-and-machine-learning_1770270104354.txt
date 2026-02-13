@@ -1,0 +1,218 @@
+You are a senior software engineer and machine learning architect with extensive experience in healthcare AI systems, scalable backend development, and production-grade ML deployment.
+
+Your task is to design and implement a complete Multiple Disease Prediction System based on the following project description:
+
+📘 Project Context
+
+In the modern healthcare landscape, early diagnosis and prevention of diseases are critical for effective treatment and patient management.
+The system must predict the likelihood of multiple diseases such as:
+
+Diabetes
+
+Heart Disease
+
+Liver Disease
+
+using patient symptoms, demographic details, and clinical parameters.
+
+The system must leverage ensemble learning, primarily Gradient Boosting, along with XGBoost and Support Vector Machines (SVM) to achieve high accuracy, sensitivity, and specificity compared to traditional classifiers.
+
+The application should support:
+
+Intelligent clinical decision support
+
+Early disease detection
+
+Scalability for EHR integration and remote health monitoring
+
+Future expansion to deep learning and image-based diagnostics
+
+🎯 Core Requirements
+1️⃣ Programming Language & Stack
+
+Use Python 3.10+
+
+ML: scikit-learn, xgboost
+
+Backend: Flask
+
+Validation: pydantic
+
+Frontend: HTML + Bootstrap (optional but preferred)
+
+Model persistence: joblib
+
+Testing: pytest
+
+Deployment-ready with Docker
+
+2️⃣ Machine Learning Implementation
+
+Train separate models for each disease
+
+Use:
+
+Gradient Boosting as primary model
+
+XGBoost for optimized ensemble learning
+
+SVM for comparison and fallback
+
+Include:
+
+Train/test split
+
+Hyperparameter tuning
+
+Evaluation metrics: accuracy, precision, recall, F1-score
+
+Save trained models as .pkl files
+
+Ensure models are reusable without retraining
+
+3️⃣ Application Architecture
+
+Design a modular, scalable architecture with:
+
+Clear separation of concerns
+
+Independent services for each disease
+
+Central API gateway
+
+Input validation layer
+4️⃣ Backend API Requirements
+
+Build REST APIs using Flask
+
+Endpoints:
+
+/predict/diabetes
+
+/predict/heart
+
+/predict/liver
+
+Accept JSON input
+
+Return:
+
+Disease name
+
+Prediction result (Positive/Negative)
+
+Confidence score
+
+Handle invalid input gracefully
+
+Ensure healthcare-safe defaults (no data storage unless required)
+
+5️⃣ Input Validation & Error Handling
+
+Use Pydantic models for strict schema validation
+
+Validate:
+
+Data types
+
+Missing values
+
+Out-of-range clinical values
+
+Return meaningful error messages
+
+Prevent server crashes from malformed input
+
+6️⃣ Frontend (Optional but Preferred)
+
+Simple responsive UI using HTML + Bootstrap
+
+Forms for patient data entry
+
+Display prediction results and confidence
+
+Designed for clinical usability
+
+7️⃣ Testing Strategy
+
+Write unit tests for:
+
+API endpoints
+
+Prediction logic
+
+Input validation
+
+Use pytest
+
+Cover both valid and invalid cases
+
+8️⃣ Documentation
+
+Provide:
+
+Clear README with:
+
+Project overview
+
+Setup instructions
+
+Dataset format
+
+API usage examples
+
+Inline code comments
+
+Deployment instructions (local + Docker)
+
+9️⃣ Deployment Readiness
+
+Provide a Dockerfile
+
+Ensure the app runs with:
+
+gunicorn
+
+Environment isolation
+
+No hardcoded paths or secrets
+
+🔮 Future Enhancements (Design for)
+
+Integration with EHR systems (FHIR-compatible)
+
+Remote patient monitoring
+
+Explainable AI (SHAP/LIME)
+
+Deep learning for medical image diagnosis
+
+Expansion to additional diseases
+
+🧠 Output Expectations
+
+Provide complete working code
+
+Follow clean code principles
+
+Ensure maintainability, scalability, and security
+
+Write code as if it will be used in a real healthcare environment
+
+Avoid toy examples; build production-quality logic
+
+Final Instruction
+
+Generate the full project implementation step-by-step, including:
+
+Architecture explanation
+
+ML model training code
+
+Backend API code
+
+Validation & error handling
+
+Testing code
+
+Deployment setup

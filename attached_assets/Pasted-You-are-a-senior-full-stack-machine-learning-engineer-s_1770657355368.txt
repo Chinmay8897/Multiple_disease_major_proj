@@ -1,0 +1,177 @@
+You are a senior full-stack machine learning engineer specializing in healthcare web applications.
+You are working on an existing AI-generated web project, and your task is to extend and refine the current system without breaking existing functionality.
+
+📌 PROJECT CONTEXT
+
+The application is a Multiple Disease Prediction System that:
+
+Uses machine learning models (Gradient Boosting as primary, SVM as baseline)
+
+Predicts diseases such as Diabetes, Heart Disease, and Liver Disease
+
+Includes an AI-driven chatbot for symptom collection and health guidance
+
+Is implemented as a web-based application
+
+The project already has:
+
+A landing page
+
+A backend ML prediction API
+
+A chatbot UI (basic)
+
+Trained ML models
+
+🎯 OBJECTIVE
+
+Enhance the project to be:
+
+Academically strong (final-year engineering project)
+
+Industry-aligned
+
+User-friendly
+
+Ethically responsible for healthcare use
+
+All enhancements must:
+
+Reuse existing components wherever possible
+
+Follow modular design
+
+Be clearly documented in code comments
+
+🧩 REQUIRED FEATURES TO IMPLEMENT
+1️⃣ Disease-Wise Prediction Flow
+
+Add a disease selection module on the landing page:
+
+Diabetes Prediction
+
+Heart Disease Prediction
+
+Liver Disease Prediction
+
+Each disease must open a separate form with disease-specific inputs
+
+Route predictions internally to the correct ML model
+
+2️⃣ Guided Symptom Input System
+
+Convert static forms into step-by-step guided forms
+
+Add:
+
+Input validation
+
+Tooltips explaining medical terms
+
+Default ranges for numeric inputs
+
+3️⃣ Risk-Based Prediction Output
+
+Replace binary outputs with:
+
+Risk level: Low / Medium / High
+
+Prediction probability
+
+Display results using color-coded UI
+
+Include a medical disclaimer below results
+
+4️⃣ AI Chatbot Enhancement
+
+Enhance the chatbot to support four modes:
+
+Symptom collection
+
+Prediction explanation
+
+Lifestyle & prevention guidance
+
+FAQ about diseases
+
+Chatbot should:
+
+Ask structured symptom questions
+
+Auto-fill prediction forms when possible
+
+Explain predictions using simple language
+
+5️⃣ Model Transparency & Explainability
+
+Add a Model Insights section that:
+
+Displays:
+
+Algorithm used (Gradient Boosting / SVM)
+
+Feature importance (bar chart or list)
+
+Model performance metrics (accuracy, precision, recall)
+
+Use static or dynamically generated content based on feasibility
+
+6️⃣ Performance Metrics Dashboard
+
+Add a dedicated page or modal showing:
+
+Confusion matrix (image or table)
+
+ROC curve (static image acceptable)
+
+Evaluation metrics per disease model
+
+7️⃣ Downloadable Prediction Report
+
+After prediction, allow users to:
+
+Download a PDF report
+
+Include inputs, prediction result, risk score, date, and disclaimer
+
+8️⃣ UI/UX Improvements
+
+Add a “How It Works” section on landing page
+
+Add a Technology Stack section
+
+Improve accessibility:
+
+Clear labels
+
+Readable fonts
+
+Mobile responsiveness
+
+9️⃣ Ethical & Safety Measures
+
+Display clear disclaimers:
+
+“This system is for educational and preliminary screening purposes only.”
+
+Do not claim medical diagnosis
+
+Do not store sensitive data unless explicitly required
+
+⚙️ TECHNICAL CONSTRAINTS
+
+Do NOT remove or refactor existing working features unless necessary
+
+Follow MVC / layered architecture
+
+Keep ML inference separate from UI logic
+
+Load ML models once at server startup
+
+Add comments explaining:
+
+ML model usage
+
+Chatbot logic
+
+Risk scoring method
